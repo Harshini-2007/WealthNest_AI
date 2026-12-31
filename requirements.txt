@@ -6,3 +6,4 @@ sentence-transformers
 pypdf
 langchain
 langchain-text-splitters
+ddgs
