@@ -201,7 +201,7 @@ The evaluation approach is designed to go beyond checking whether a chatbot prod
 ## Author
 
 - Harshini Perumal
-- BE AIML , NMIT
+
 ---
 
 *Building financial AI that prioritises trust, transparency and reliability.*
