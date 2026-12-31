@@ -197,7 +197,7 @@ The evaluation approach is designed to go beyond checking whether a chatbot prod
 
 **Project:** WealthNest AI  
 **Challenge:** WealthNest National Case Study Challenge 2026 
-**Team Finnovate**
+- **Team Finnovate**
 
 ## Author
 
