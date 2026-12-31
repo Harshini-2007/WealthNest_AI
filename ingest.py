@@ -2,7 +2,7 @@
 from pathlib import Path
 from pypdf import PdfReader
 
-DOCUMENTS_FOLDER = Path("documents")
+DOCUMENTS_FOLDER = Path(__file__).resolve().parent / "documents"
 
 
 def load_pdf(pdf_path):
