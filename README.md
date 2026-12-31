@@ -91,13 +91,13 @@ Includes safeguards for insufficient evidence, unsupported numerical claims and 
 <img width="1920" height="1080" alt="Screenshot (1314)" src="https://github.com/user-attachments/assets/c5c79f8f-e644-4f1b-bfde-d1c0c9fedacf" />
 <img width="1920" height="1080" alt="Screenshot (1312)" src="https://github.com/user-attachments/assets/d1eb8cf6-4286-49fb-a9a9-8e9499993df7" />
 
-![FD vs Debt Fund Comparison](screenshots/fd-debt-comparison.png)
+
 
 ### Financial Visualisation
 <!-- Add investment comparison chart screenshot here -->
 <img width="1920" height="1080" alt="Screenshot (1311)" src="https://github.com/user-attachments/assets/61e75728-7864-43c6-bb27-7caff07cccef" />
 
-![Financial Visualisation](screenshots/financial-visualisation.png)
+
 
 ## 🧠 Example Use Case
 
@@ -199,8 +199,9 @@ The evaluation approach is designed to go beyond checking whether a chatbot prod
 **Challenge:** WealthNest National Case Study Challenge 2026  
 
 ## Author
-Harshini Perumal
-BE AIML , NMIT
+
+- Harshini Perumal
+- BE AIML , NMIT
 ---
 
 *Building financial AI that prioritises trust, transparency and reliability.*
